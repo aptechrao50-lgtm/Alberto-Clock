@@ -20,7 +20,7 @@ let data = [
      {
         id: 3,
         img: "Images/card3.jpg",
-        title : "Nike Air",
+        title : "Nike Air1",
         txt : "Inspiring the world's athletes, Nike delivers innovative products, experiences and services."
     },
 
